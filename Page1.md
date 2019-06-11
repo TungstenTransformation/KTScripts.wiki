@@ -1,5 +1,6 @@
 # Title
-```Public Sub Subfields_Sort(subfields As CscXDocSubFields, Comparer As ComparerDelegate)
+```Visual Basic
+Public Sub Subfields_Sort(subfields As CscXDocSubFields, Comparer As ComparerDelegate)
    'Sort subfields using a comparer
    'we have to copy the subfields to an array, sort the array and then copy back to the subfields
    Dim sfs() As CscXDocSubField, s As Long
